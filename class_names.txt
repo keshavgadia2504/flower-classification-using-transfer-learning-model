@@ -1,0 +1,7 @@
+callas
+carnations
+daisies
+lilies
+orchids
+roses
+tulips
